@@ -1,0 +1,40 @@
+export const business = {
+  name: "Faraz Plumbing",
+  shortName: "Faraz Rasool",
+  founderName: "Faraz",
+  phone: "+923201619619",
+  phoneRaw: "03201619619",
+  whatsapp: "+923201619619",
+  city: "Lahore",
+  state: "Punjab",
+  address: "Amna Tower, Lahore, Punjab 54000",
+  email: "connect@acmelimited.net",
+  heroTitle: "Cele mai de încredere servicii de instalații sanitare și desfundare din Lahore",
+  tagline: "Rezolvă problema corect – Alege Faraz Plumbing",
+  yearFounded: 1989,
+  services: [
+    "Instalații Sanitare de Urgență",
+    "Instalații Sanitare Rezidențiale",
+    "Instalații Sanitare Comerciale",
+    "Curățare Scurgeri",
+    "Detectare Scurgeri de Apă",
+    "Reparații Boilere / Încălzitoare",
+    "Servicii Conducte de Gaz",
+    "Reparații Canalizare",
+    "Testare Reflux",
+    "Instalare Obiecte Sanitare",
+    "Înlocuire Conducte (Repiping)",
+    "Inspecții Tehnice"
+  ],
+  serviceAreas: [
+    "Gulberg",
+    "DHA",
+    "Model Town",
+    "Johar Town",
+    "Bahria Town",
+    "Cantt",
+    "Faisal Town"
+  ],
+  certifications: "Contractori Autorizați",
+  tagline2: "Răspuns garantat în aceeași zi pentru toți vecinii"
+};

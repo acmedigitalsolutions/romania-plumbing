@@ -1,0 +1,10 @@
+{
+  "name": "Faraz Plumbing - Master Services",
+  "description": "Lahore's premier dedicated plumbing platform. Expert residential, commercial, and emergency plumbing solutions with integrated booking and realistic pipeline simulator.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
